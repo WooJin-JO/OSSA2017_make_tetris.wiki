@@ -1,6 +1,7 @@
 # 2017CSE2019 오픈소스 개발
-## Project #02 2012048908 조우진
+# Project #02 2012048908 조우진
 ***
+## 스크린샷
 ### 기본 화면
 ![](https://raw.githubusercontent.com/WooJin-JO/OSSA2017_make_tetris/master/Tetris/img/1.png)
 ![](https://raw.githubusercontent.com/WooJin-JO/OSSA2017_make_tetris/master/Tetris/img/2.png)
