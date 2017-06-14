@@ -34,5 +34,5 @@
 * 배경음이 2가지중 1가지가 랜덤하게 재생 됩니다.
    1. Motivity-Nam,Goo-min
    1. Second run-Nam,Goo-min
-   1. [배경음 출처](tales.nexon.com) 다운로드에서 다운로드 가능[비상업적 목적으로 이용시 제한 없이 이용가능]
+   1. [배경음 출처](https://tales.nexon.com) 다운로드에서 다운로드 가능[비상업적 목적으로 이용시 제한 없이 이용가능]
 * 일시정지 기능 구현 [Press Button "P"]
