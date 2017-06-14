@@ -22,6 +22,8 @@
 ## 추가 구현 기능
 * 레벨에 따라서 속도가 빨라집니다.
 * 초기화면에 메뉴를 만들었습니다.
-  1. 게임시작
-  1. 키설명
-  1. Tetris 가로 넓이 선택
+![](https://raw.githubusercontent.com/WooJin-JO/OSSA2017_make_tetris/master/Tetris/img/2.png)
+* 키를 알려주는 페이지를 추가 하였습니다.
+![](https://raw.githubusercontent.com/WooJin-JO/OSSA2017_make_tetris/master/Tetris/img/3.png)
+* Tetris 가로 넓이를 선택하는 페이지를 추가 하였습니다.
+![](https://raw.githubusercontent.com/WooJin-JO/OSSA2017_make_tetris/master/Tetris/img/4.png)
